@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-09T06:26:18Z",
-  "windowStart": "2026-11-09",
-  "windowEnd": "2027-11-09",
-  "raceCount": 18,
+  "updatedAt": "2026-11-16T06:28:14Z",
+  "windowStart": "2026-11-16",
+  "windowEnd": "2027-11-16",
+  "raceCount": 12,
   "statusChanges": [],
   "removedOutsideWindow": [
-    "2026凯乐石第十一届环四姑娘山超级越野跑",
-    "2026大蜀道100越野赛 by UTMB®",
-    "2026斯巴达勇士赛-莫干山站",
-    "2026澜跑无锡宜兴阳羡100越野挑战赛",
-    "2026第三届肇庆100越野赛",
-    "2026三清山云端越野赛"
+    "2026可隆宁海越野挑战赛",
+    "TransLantau by UTMB®",
+    "2026 XTERRA 越野跑世界系列赛·张家界武陵源站",
+    "2026易宏实业穿越山海百公里越野赛",
+    "户外特工2026黄山西宏越野秋季赛",
+    "2026户外特工“山顶见”越野赛·桂林永福登云山站"
   ],
   "newRaces": [],
   "note": "This stage automatically maintains dates and statuses. Verified external source adapters can be added later."

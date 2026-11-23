@@ -1,152 +1,15 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-16T06:28:14Z",
-    "windowStart": "2026-11-16",
-    "windowEnd": "2027-11-16",
-    "raceCount": 12,
+    "lastUpdated": "2026-11-23T07:36:57Z",
+    "windowStart": "2026-11-23",
+    "windowEnd": "2027-11-23",
+    "raceCount": 8,
     "openCount": 51,
     "pendingCount": 24,
     "updateMode": "scheduled-status-refresh",
     "note": "以 2026-07-01 完整底表為基礎，依 2026-07-17 重算狀態，並補入最新公開報名賽事。未重新核驗者不視為可報名。"
   },
   "races": [
-    {
-      "id": "b2a22afd6bdd01",
-      "name": "2026崇义100越野赛",
-      "province": "江西",
-      "city": "赣州市崇义县",
-      "region": "華南",
-      "date": "2026-11-21",
-      "registrationOpen": "",
-      "deadline": "",
-      "status": "pending",
-      "sourceStatus": "未显示截止/待确认",
-      "utmb": false,
-      "nearRank": 6,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "100K+"
-      ],
-      "categories": [
-        {
-          "km": 100,
-          "elev": null,
-          "label": "100K",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "低",
-      "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-16"
-    },
-    {
-      "id": "414106b47f3cbf",
-      "name": "2026广东从化一百越野赛",
-      "province": "广东",
-      "city": "广州市从化区",
-      "region": "華南",
-      "date": "2026-11-21",
-      "registrationOpen": "",
-      "deadline": "",
-      "status": "pending",
-      "sourceStatus": "未显示截止/待确认",
-      "utmb": false,
-      "nearRank": 0,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "離廣州較近",
-        "100K+"
-      ],
-      "categories": [
-        {
-          "km": 100,
-          "elev": null,
-          "label": "100K",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "低",
-      "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-16"
-    },
-    {
-      "id": "3c7a01000ebd25",
-      "name": "第九届漓江越野跑",
-      "province": "广西",
-      "city": "桂林市阳朔县",
-      "region": "華南",
-      "date": "2026-11-21",
-      "registrationOpen": "",
-      "deadline": "2026-09-30",
-      "status": "closed",
-      "sourceStatus": "报名中",
-      "utmb": false,
-      "nearRank": 3,
-      "recommended": true,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "離廣州較近"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "多组别待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "中",
-      "notes": "SKYLINE天际线系列",
-      "lastProcessedAt": "2026-11-16"
-    },
-    {
-      "id": "0fc6c34d68d03e",
-      "name": "2026第二十五届西湖跑山赛",
-      "province": "浙江",
-      "city": "杭州市上城区",
-      "region": "華東",
-      "date": "2026-11-22",
-      "registrationOpen": "",
-      "deadline": "2026-05-08",
-      "status": "closed",
-      "sourceStatus": "已截止",
-      "utmb": false,
-      "nearRank": 13,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "未來 365 天賽事"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "跑山赛，多组别待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "中",
-      "notes": "国内历史悠久跑山赛",
-      "lastProcessedAt": "2026-11-16"
-    },
     {
       "id": "ba52ff0a8b185b",
       "name": "2026亚太越野跑锦标赛",
@@ -179,7 +42,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "低",
       "notes": "锦标赛性质，报名资格需另查",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "411e5a3a4c2c0c",
@@ -213,7 +76,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "仅剩少年10K提示曾出现，需确认补录",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "475ee7dc95282f",
@@ -247,7 +110,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "年终训练赛",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "de6980baa0c881",
@@ -294,7 +157,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "阳朔100，已截止",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "2c75cb039b5db0",
@@ -328,7 +191,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "低",
       "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "b598529cb070ec",
@@ -362,7 +225,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "低",
       "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "80f724c13700e0",
@@ -396,7 +259,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "LNT徒步大会，不一定是越野跑",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     },
     {
       "id": "7710585727763c",
@@ -430,7 +293,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "使用4月15日作为排序用估计日期；实际日期待官方公布",
-      "lastProcessedAt": "2026-11-16"
+      "lastProcessedAt": "2026-11-23"
     }
   ]
 }

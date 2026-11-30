@@ -1,117 +1,15 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-23T07:36:57Z",
-    "windowStart": "2026-11-23",
-    "windowEnd": "2027-11-23",
-    "raceCount": 8,
+    "lastUpdated": "2026-11-30T08:20:17Z",
+    "windowStart": "2026-11-30",
+    "windowEnd": "2027-11-30",
+    "raceCount": 5,
     "openCount": 51,
     "pendingCount": 24,
     "updateMode": "scheduled-status-refresh",
     "note": "以 2026-07-01 完整底表為基礎，依 2026-07-17 重算狀態，並補入最新公開報名賽事。未重新核驗者不視為可報名。"
   },
   "races": [
-    {
-      "id": "ba52ff0a8b185b",
-      "name": "2026亚太越野跑锦标赛",
-      "province": "福建",
-      "city": "南平市武夷山市",
-      "region": "華南",
-      "date": "2026-11-24",
-      "registrationOpen": "",
-      "deadline": "",
-      "status": "pending",
-      "sourceStatus": "未显示截止/待确认",
-      "utmb": false,
-      "nearRank": 5,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "離廣州較近"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "锦标赛组别待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "低",
-      "notes": "锦标赛性质，报名资格需另查",
-      "lastProcessedAt": "2026-11-23"
-    },
-    {
-      "id": "411e5a3a4c2c0c",
-      "name": "2026第十一届大武夷超级山径赛",
-      "province": "福建",
-      "city": "南平市武夷山市",
-      "region": "華南",
-      "date": "2026-11-28",
-      "registrationOpen": "",
-      "deadline": "2026-05-10",
-      "status": "closed",
-      "sourceStatus": "已截止",
-      "utmb": false,
-      "nearRank": 5,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "離廣州較近"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "超级山径，多组别待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "中",
-      "notes": "仅剩少年10K提示曾出现，需确认补录",
-      "lastProcessedAt": "2026-11-23"
-    },
-    {
-      "id": "475ee7dc95282f",
-      "name": "2026开野越野训练赛·安吉年终站",
-      "province": "浙江",
-      "city": "湖州市安吉县",
-      "region": "華東",
-      "date": "2026-11-29",
-      "registrationOpen": "",
-      "deadline": "2026-10-31",
-      "status": "closed",
-      "sourceStatus": "报名中",
-      "utmb": false,
-      "nearRank": 13,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "未來 365 天賽事"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "未公开/待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=11",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "中",
-      "notes": "年终训练赛",
-      "lastProcessedAt": "2026-11-23"
-    },
     {
       "id": "de6980baa0c881",
       "name": "2026 NORTHLAND诺诗兰阳朔100徒步越野赛",
@@ -157,7 +55,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "阳朔100，已截止",
-      "lastProcessedAt": "2026-11-23"
+      "lastProcessedAt": "2026-11-30"
     },
     {
       "id": "2c75cb039b5db0",
@@ -191,7 +89,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "低",
       "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-23"
+      "lastProcessedAt": "2026-11-30"
     },
     {
       "id": "b598529cb070ec",
@@ -225,7 +123,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "低",
       "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-23"
+      "lastProcessedAt": "2026-11-30"
     },
     {
       "id": "80f724c13700e0",
@@ -259,7 +157,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "LNT徒步大会，不一定是越野跑",
-      "lastProcessedAt": "2026-11-23"
+      "lastProcessedAt": "2026-11-30"
     },
     {
       "id": "7710585727763c",
@@ -293,7 +191,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "使用4月15日作为排序用估计日期；实际日期待官方公布",
-      "lastProcessedAt": "2026-11-23"
+      "lastProcessedAt": "2026-11-30"
     }
   ]
 }

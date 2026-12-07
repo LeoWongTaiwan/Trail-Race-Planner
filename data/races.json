@@ -1,130 +1,15 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-30T08:20:17Z",
-    "windowStart": "2026-11-30",
-    "windowEnd": "2027-11-30",
-    "raceCount": 5,
+    "lastUpdated": "2026-12-07T08:08:53Z",
+    "windowStart": "2026-12-07",
+    "windowEnd": "2027-12-07",
+    "raceCount": 2,
     "openCount": 51,
     "pendingCount": 24,
     "updateMode": "scheduled-status-refresh",
     "note": "以 2026-07-01 完整底表為基礎，依 2026-07-17 重算狀態，並補入最新公開報名賽事。未重新核驗者不視為可報名。"
   },
   "races": [
-    {
-      "id": "de6980baa0c881",
-      "name": "2026 NORTHLAND诺诗兰阳朔100徒步越野赛",
-      "province": "广西",
-      "city": "桂林市阳朔县",
-      "region": "華南",
-      "date": "2026-12-05",
-      "registrationOpen": "",
-      "deadline": "2026-06-19",
-      "status": "closed",
-      "sourceStatus": "已截止",
-      "utmb": false,
-      "nearRank": 3,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "離廣州較近",
-        "100K+"
-      ],
-      "categories": [
-        {
-          "km": 110,
-          "elev": null,
-          "label": "110K",
-          "index": ""
-        },
-        {
-          "km": 50,
-          "elev": null,
-          "label": "50K",
-          "index": ""
-        },
-        {
-          "km": 35,
-          "elev": null,
-          "label": "35K",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=12",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "中",
-      "notes": "阳朔100，已截止",
-      "lastProcessedAt": "2026-11-30"
-    },
-    {
-      "id": "2c75cb039b5db0",
-      "name": "2026 XTERRA 太湖越野挑战赛",
-      "province": "江苏",
-      "city": "苏州市吴中区",
-      "region": "華東",
-      "date": "2026-12-05",
-      "registrationOpen": "",
-      "deadline": "",
-      "status": "pending",
-      "sourceStatus": "未显示截止/待确认",
-      "utmb": false,
-      "nearRank": 16,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "未來 365 天賽事"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "越野挑战赛，公里数待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=12",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "低",
-      "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-30"
-    },
-    {
-      "id": "b598529cb070ec",
-      "name": "2026黄山仰山古道山径赛",
-      "province": "安徽",
-      "city": "黄山市休宁县",
-      "region": "華東",
-      "date": "2026-12-06",
-      "registrationOpen": "",
-      "deadline": "",
-      "status": "pending",
-      "sourceStatus": "未显示截止/待确认",
-      "utmb": false,
-      "nearRank": 14,
-      "recommended": false,
-      "travel": "待核驗",
-      "weather": "賽前一週更新",
-      "reasons": [
-        "未來 365 天賽事"
-      ],
-      "categories": [
-        {
-          "km": 0,
-          "elev": null,
-          "label": "未公开/待核验",
-          "index": ""
-        }
-      ],
-      "points": "待核验",
-      "sourceUrl": "https://zuicool.com/events?type=trail-run&when=12",
-      "verifiedAt": "2026-07-01",
-      "dataQuality": "低",
-      "notes": "需查官方渠道",
-      "lastProcessedAt": "2026-11-30"
-    },
     {
       "id": "80f724c13700e0",
       "name": "2026安徽户外LNT四季江淮徒步大会・12月・绩溪站・徽杭古道",
@@ -157,7 +42,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "LNT徒步大会，不一定是越野跑",
-      "lastProcessedAt": "2026-11-30"
+      "lastProcessedAt": "2026-12-07"
     },
     {
       "id": "7710585727763c",
@@ -191,7 +76,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "使用4月15日作为排序用估计日期；实际日期待官方公布",
-      "lastProcessedAt": "2026-11-30"
+      "lastProcessedAt": "2026-12-07"
     }
   ]
 }

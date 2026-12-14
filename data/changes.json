@@ -1,14 +1,10 @@
 {
-  "updatedAt": "2026-12-07T08:08:53Z",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2027-12-07",
+  "updatedAt": "2026-12-14T14:03:04Z",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2027-12-14",
   "raceCount": 2,
   "statusChanges": [],
-  "removedOutsideWindow": [
-    "2026 NORTHLAND诺诗兰阳朔100徒步越野赛",
-    "2026 XTERRA 太湖越野挑战赛",
-    "2026黄山仰山古道山径赛"
-  ],
+  "removedOutsideWindow": [],
   "newRaces": [],
   "note": "This stage automatically maintains dates and statuses. Verified external source adapters can be added later."
 }

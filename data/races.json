@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07T08:08:53Z",
-    "windowStart": "2026-12-07",
-    "windowEnd": "2027-12-07",
+    "lastUpdated": "2026-12-14T14:03:04Z",
+    "windowStart": "2026-12-14",
+    "windowEnd": "2027-12-14",
     "raceCount": 2,
     "openCount": 51,
     "pendingCount": 24,
@@ -42,7 +42,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "LNT徒步大会，不一定是越野跑",
-      "lastProcessedAt": "2026-12-07"
+      "lastProcessedAt": "2026-12-14"
     },
     {
       "id": "7710585727763c",
@@ -76,7 +76,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "使用4月15日作为排序用估计日期；实际日期待官方公布",
-      "lastProcessedAt": "2026-12-07"
+      "lastProcessedAt": "2026-12-14"
     }
   ]
 }

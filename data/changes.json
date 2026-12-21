@@ -1,10 +1,12 @@
 {
-  "updatedAt": "2026-12-14T14:03:04Z",
-  "windowStart": "2026-12-14",
-  "windowEnd": "2027-12-14",
-  "raceCount": 2,
+  "updatedAt": "2026-12-21T05:39:10Z",
+  "windowStart": "2026-12-21",
+  "windowEnd": "2027-12-21",
+  "raceCount": 1,
   "statusChanges": [],
-  "removedOutsideWindow": [],
+  "removedOutsideWindow": [
+    "2026安徽户外LNT四季江淮徒步大会・12月・绩溪站・徽杭古道"
+  ],
   "newRaces": [],
   "note": "This stage automatically maintains dates and statuses. Verified external source adapters can be added later."
 }

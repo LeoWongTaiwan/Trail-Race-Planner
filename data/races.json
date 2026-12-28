@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21T05:39:10Z",
-    "windowStart": "2026-12-21",
-    "windowEnd": "2027-12-21",
+    "lastUpdated": "2026-12-28T06:30:21Z",
+    "windowStart": "2026-12-28",
+    "windowEnd": "2027-12-28",
     "raceCount": 1,
     "openCount": 51,
     "pendingCount": 24,
@@ -42,7 +42,7 @@
       "verifiedAt": "2026-07-01",
       "dataQuality": "中",
       "notes": "使用4月15日作为排序用估计日期；实际日期待官方公布",
-      "lastProcessedAt": "2026-12-21"
+      "lastProcessedAt": "2026-12-28"
     }
   ]
 }
